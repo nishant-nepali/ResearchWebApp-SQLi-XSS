@@ -1,0 +1,7 @@
+Options -Indexes
+DirectoryIndex index.php
+
+# Prevent direct listing/access to configuration and database files.
+<FilesMatch "\.(sql|md)$">
+    Require all denied
+</FilesMatch>
